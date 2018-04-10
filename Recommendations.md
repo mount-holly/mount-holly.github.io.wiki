@@ -26,5 +26,26 @@ The workflow should be:
 **10 seconds (total time: 9.16 minutes):** Zach forms and asks Kolby a question. Kolby types-up question.  
 **10 seconds (total time: 9.33 minutes):** Owen forms and asks Kolby a question. Zach types-up question.  
 **10 seconds (total time: 9.50 minutes):** Derek forms and asks Kolby a question. Owen types-up question.  
+  
+**1200 seconds (total time: 29.50 minutes):** Work toward a goal, preferably a little goal.  
+  
+**120 seconds (total time: 31.50 minutes):** Stand up, stretch, smile but do not talk.  
+  
+**1200 seconds (total time: 51.50 minutes):** Work toward a goal, preferably a little goal.  
+  
+**300 seconds (total time: 56.50 minutes):** Type yourself a note describing where you've left off. Save and upload any work.  
+  
+**150 seconds (total time: 59.00 minutes):** Browse through [Codepen](https://codepen.io/) or similar website for inspiration. Be sure to bookmark, heart, or otherwise save whatever inspires you.  
+  
+**60 seconds (total time: 60.00 minutes):** Put-away your computer and/or game materials.  
+**repeat the above every school day for a week and you will be the best coders in school**  
+  
+**repeat the above every school day for a month and you will be among the best coders in town**  
 
- 
+**repeat the above every work day for a year and you will be among the best coders in TRSU**
+  
+**repeat the above every work day for five year and you will be among the best coders in Vermont**
+  
+Programming is code. Anyone can write code. With time and energy, anyone can become a master programmer. 
+
+
