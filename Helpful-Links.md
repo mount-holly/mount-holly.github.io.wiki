@@ -41,7 +41,7 @@ these are mostly about web development because that's mostly what I know.
 
 ***  
 ## **Difficult or Outdated Things that Stalk the Web like Zombies and you should (probably) Avoid**  
-[anything jQuery]()  
+[anything jQuery](http://blog.isleofcode.com/the-real-reason-to-avoid-jquery/)  
 jQuery is still useful and still widely in use but it's not the future of development
 [any Javascript labeled ES5 or that was written before, say, 2009]()  
 as a rule, reference new code before old code. Some old code is amazing and some new code is garbage but there have been many major changes to Javascript so reading old code can lead one to develop outdated skills. 
