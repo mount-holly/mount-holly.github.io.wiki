@@ -1,5 +1,4 @@
-# **Helpful-Links**
-### these are mostly about web development because that's mostly what I know. 
+these are mostly about web development because that's mostly what I know. 
   
 ***
 ## **Inspiration**  
