@@ -10,21 +10,21 @@ The workflow should be:
 **60 seconds (total time: 2.00 minutes):** boot-up computer, open text editor, open browser to this GitHub site, log-in, download work in progress or copy it to a new text file, save file with a new name, open file in new browser window. Assemble any necessary physical objects (game boards, pieces, dice etc.)  
 **30 seconds (total time: 2.50 minutes):** read yesterday's log to recall where you left off.  
 **60 seconds (total time: 3.50 minutes):** ruminate and jot notes  
-**60 seconds (total time: 4.50 minutes):** Student 1 narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Student 1 reviews and answers yesterday's questions, 10-15 second answer per question.  
-**10 seconds (total time: 4.66 minutes):** Student 2 forms and asks Student 1 a question. Student 1 types-up question.  
-**10 seconds (total time: 4.83 minutes):** Student 3 forms and asks Student 1 a question. Student 2 types-up question.  
-**10 seconds (total time: 5.00 minutes):** Student 4 forms and asks Student 1 a question. Student 3 types-up question.  
-**60 seconds (total time: 6.00 minutes):** Student 2 narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Student 2 reviews and answers yesterday's questions, 10-15 second answer per question.  
-**10 seconds (total time: 6.16 minutes):** Student 3 forms and asks Student 2 a question. Student 2 types-up question.  
-**10 seconds (total time: 6.33 minutes):** Student 4 forms and asks Student 2 a question. Student 3 types-up question.  
-**10 seconds (total time: 6.50 minutes):** Student 1 forms and asks Student 2 a question. Student 4 types-up question.  
-**60 seconds (total time: 7.50 minutes):** Student 3 narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Student 3 reviews and answers yesterday's questions, 10-15 second answer per question.  
-**10 seconds (total time: 7.66 minutes):** Student 4 forms and asks Student 3 a question. Student 3 types-up question.  
-**10 seconds (total time: 7.83 minutes):** Student 1 forms and asks Student 3 a question. Student 4 types-up question.  
-**10 seconds (total time: 8.00 minutes):** Student 2 forms and asks Student 3 a question. Student 1 types-up question.  
-**60 seconds (total time: 9.00 minutes):** Student 4 narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Student 4 reviews and answers yesterday's questions, 10-15 second answer per question.  
-**10 seconds (total time: 9.16 minutes):** Student 1 forms and asks Student 4 a question. Student 4 types-up question.  
-**10 seconds (total time: 9.33 minutes):** Student 2 forms and asks Student 4 a question. Student 1 types-up question.  
-**10 seconds (total time: 9.50 minutes):** Student 3 forms and asks Student 4 a question. Student 2 types-up question.  
+**60 seconds (total time: 4.50 minutes):** Zach narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Zach reviews and answers yesterday's questions, 10-15 second answer per question.  
+**10 seconds (total time: 4.66 minutes):** Owen forms and asks Zach a question. Zach types-up question.  
+**10 seconds (total time: 4.83 minutes):** Derek forms and asks Zach a question. Owen types-up question.  
+**10 seconds (total time: 5.00 minutes):** Kolby forms and asks Zach a question. Derek types-up question.  
+**60 seconds (total time: 6.00 minutes):** Owen narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Owen reviews and answers yesterday's questions, 10-15 second answer per question.  
+**10 seconds (total time: 6.16 minutes):** Derek forms and asks Owen a question. Owen types-up question.  
+**10 seconds (total time: 6.33 minutes):** Kolby forms and asks Owen a question. Derek types-up question.  
+**10 seconds (total time: 6.50 minutes):** Zach forms and asks Owen a question. Kolby types-up question.  
+**60 seconds (total time: 7.50 minutes):** Derek narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Derek reviews and answers yesterday's questions, 10-15 second answer per question.  
+**10 seconds (total time: 7.66 minutes):** Kolby forms and asks Derek a question. Derek types-up question.  
+**10 seconds (total time: 7.83 minutes):** Zach forms and asks Derek a question. Kolby types-up question.  
+**10 seconds (total time: 8.00 minutes):** Owen forms and asks Derek a question. Zach types-up question.  
+**60 seconds (total time: 9.00 minutes):** Kolby narrates to group if your goals have changed, where you left off, and what you plan to do today. Three sentences, 10 seconds each. Then Kolby reviews and answers yesterday's questions, 10-15 second answer per question.  
+**10 seconds (total time: 9.16 minutes):** Zach forms and asks Kolby a question. Kolby types-up question.  
+**10 seconds (total time: 9.33 minutes):** Owen forms and asks Kolby a question. Zach types-up question.  
+**10 seconds (total time: 9.50 minutes):** Derek forms and asks Kolby a question. Owen types-up question.  
 
  
