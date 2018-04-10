@@ -1,28 +1,31 @@
 # **Helpful-Links**
+### these are mostly about web development because that's mostly what I know. 
   
 ***
 ## **Inspiration**  
 [Codepen](https://codepen.io/)  
-[Css-Tricks]()  
+[Css-Tricks](https://css-tricks.com/)  
+[Sarah Drasner](https://sarahdrasnerdesign.com/)  
   
 ***  
 ## **Specific Questions**  
-[Codepen](https://codepen.io/)  
+[Stack Overflow](https://stackoverflow.com/)  
   
 ***  
 ## **Useful Blogs and Podcasts**  
 [Codepen](https://codepen.io/)  
-[Css-Tricks]()  
+[Shop Talk](http://shoptalkshow.com/)   
+[Medium's Technology Platform](https://medium.com/topic/programming)  
+[Hacker News](https://news.ycombinator.com/)  
 
 ***  
 ## **Reference**  
-[Mozilla Developer Network]()
+[Mozilla Developer Network](https://developer.mozilla.org/en-US/)  
   
 ***  
 ## **Personally Approved Courses/Instructors**  
-[Udemy's]()
-[Maximillian]()  
-[Sarah Drasner]()  
+[Maximilian Schwarzmueller](https://mschwarzmueller.com/)  
+[Max's Vue.js Course](https://www.udemy.com/vuejs-2-the-complete-guide/?couponCode=PROMO_1)
 
   
 ***  
